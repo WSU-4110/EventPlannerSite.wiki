@@ -1,7 +1,5 @@
 # 📅 Sprint Retrospective
 
-This document summarizes the retrospective notes for sprints completed between **Jan 20, 2025** and **Apr 1, 2025** for the Event Planner Website project. It includes individual reflections and group-level observations, organized by sprint.
-
 ---
 
 ## 🌀 Sprint 1 Retrospective
