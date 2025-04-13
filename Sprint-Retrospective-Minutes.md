@@ -1,54 +1,64 @@
-Sprint 1 Retrospective
+# 📅 Sprint Retrospective
 
-Date: Jan 29, 2025
-Individuals
+This document summarizes the retrospective notes for sprints completed between **Jan 20, 2025** and **Apr 1, 2025** for the Event Planner Website project. It includes individual reflections and group-level observations, organized by sprint.
 
-    James
-    Start Doing: Will begin setting up the Firebase Firestore structure for storing events, user data, and RSVPs. Also planning to work on the basic user authentication flow.
+---
 
-    John
-    Start Doing: Will focus on implementing the event creation UI and frontend functionality to push event data to Firestore. Also plans to handle form validations.
+## 🌀 Sprint 1 Retrospective
 
-Group
+**Date:** Jan 29, 2025
 
-    Continue Doing: Team communication and task division have been smooth, so we will continue with the current collaboration process.
+### Individuals
 
-    Stop Doing: Stop pushing directly to the main branch without using feature branches and pull requests.
+- **James**  
+  *Start Doing:* Will begin setting up the Firebase Firestore structure for storing events, user data, and RSVPs. Also planning to work on the basic user authentication flow.
 
-Sprint 2 Retrospective
+- **John**  
+  *Start Doing:* Will focus on implementing the event creation UI and frontend functionality to push event data to Firestore. Also plans to handle form validations.
 
-Date: Feb 20, 2025
-Individuals
+### Group
 
-    James
-    Start Doing: Begin integrating RSVP functionality and displaying a list of upcoming events using Firestore queries. Will also start preparing backend logic for discussion forum messages.
+- *Continue Doing:* Team communication and task division have been smooth, so we will continue with the current collaboration process.
+- *Stop Doing:* Stop pushing directly to the main branch without using feature branches and pull requests.
 
-    John
-    Start Doing: Start building the discussion forum interface and develop the real-time chat feature using Firebase Realtime Database. Will also write Jest unit tests for key UI logic.
+---
 
-Group
+## 🌀 Sprint 2 Retrospective
 
-    Start Doing: Begin cleaning up older code and using consistent UI components. Improve branch organization by naming and reviewing pull requests.
+**Date:** Feb 20, 2025
 
-    Continue Doing: Continue building features in small increments and testing early. Progress is steady and on track.
+### Individuals
 
-    Stop Doing: Stop hardcoding configuration values—start using a separate config file for Firebase and app settings.
+- **James**  
+  *Start Doing:* Begin integrating RSVP functionality and displaying a list of upcoming events using Firestore queries. Will also start preparing backend logic for discussion forum messages.
 
-Sprint 3 Retrospective
+- **John**  
+  *Start Doing:* Start building the discussion forum interface and develop the real-time chat feature using Firebase Realtime Database. Will also write Jest unit tests for key UI logic.
 
-Date: Mar 17, 2025
-Individuals
+### Group
 
-    James
-    Start Doing: Work on implementing automated email notifications for event confirmations and reminders using Firebase Cloud Functions.
+- *Start Doing:* Begin cleaning up older code and using consistent UI components. Improve branch organization by naming and reviewing pull requests.
+- *Continue Doing:* Continue building features in small increments and testing early. Progress is steady and on track.
+- *Stop Doing:* Stop hardcoding configuration values—start using a separate config file for Firebase and app settings.
 
-    John
-    Start Doing: Continue improving the discussion forum layout and integrate the feedback system for event ratings.
+---
 
-Group
+## 🌀 Sprint 3 Retrospective
 
-    Start Doing: Start testing responsiveness across devices and prepare for mobile optimization.
+**Date:** Mar 17, 2025
 
-    Continue Doing: Keep focusing on one feature per sprint to avoid overlapping responsibilities.
+### Individuals
 
-    Stop Doing: Stop skipping unit testing during development—ensure each function has coverage.
+- **James**  
+  *Start Doing:* Work on implementing automated email notifications for event confirmations and reminders using Firebase Cloud Functions.
+
+- **John**  
+  *Start Doing:* Continue improving the discussion forum layout and integrate the feedback system for event ratings.
+
+### Group
+
+- *Start Doing:* Start testing responsiveness across devices and prepare for mobile optimization.
+- *Continue Doing:* Keep focusing on one feature per sprint to avoid overlapping responsibilities.
+- *Stop Doing:* Stop skipping unit testing during development—ensure each function has coverage.
+
+---
