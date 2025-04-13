@@ -20,7 +20,7 @@ The Event Planner Website is built using **HTML, CSS, JavaScript**, and **Fireba
 
 ## 👥 Authors
 
-- John Hu - 
+- John Hu - hn1456@wayne.edu
 - Jibran Iqbal - hk9822@wayne.edu
 
 ---
