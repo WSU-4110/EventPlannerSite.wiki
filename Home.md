@@ -15,6 +15,7 @@ The Event Planner Website is built using **HTML, CSS, JavaScript**, and **Fireba
 - [Daily Standup Meetings](./Daily-Standup-Meetings)
 - [Sprint Planning Minutes](./Sprint-Planning-Minutes)
 - [Sprint Retrospective Minutes](./Sprint-Retrospective-Minutes)
+- [Product Backlog](./Product-Backlog)
 
 ---
 
